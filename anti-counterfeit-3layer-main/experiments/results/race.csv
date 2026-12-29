@@ -1,0 +1,11 @@
+"NOTE: all data is simulated. Seeds: [42, 7, 13, 99, 256]",,,,,,,,,,
+scheme,scenario,n_trials,clone_accepted_rate_mean,clone_accepted_rate_std,genuine_rejected_rate_mean,genuine_rejected_rate_std,genuine_disputed_rate_mean,genuine_disputed_rate_std,genuine_recovered_rate_mean,genuine_recovered_rate_std
+static_qr,replay,1000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+static_qr,skim_first,1000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+static_qr,guess,1000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+hacp5_baseline,replay,1000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+hacp5_baseline,skim_first,1000,1.0000,0.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+hacp5_baseline,guess,1000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+nfc_cmac,replay,1000,0.0000,0.0000,0.0000,0.0000,0.3718,0.0181,1.0000,0.0000
+nfc_cmac,skim_first,1000,1.0000,0.0000,0.0000,0.0000,1.0000,0.0000,1.0000,0.0000
+nfc_cmac,guess,1000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
